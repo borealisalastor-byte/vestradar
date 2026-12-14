@@ -159,7 +159,7 @@ GET /api/meta          # 品种目录、节奏、时段状态、新闻开关、�
 ## 开发与测试
 
 ```bash
-python -m unittest discover -s tests -v     # 53 项，全程离线
+python -m unittest discover -s tests -v     # 69 项，全程离线
 python -m vestradar selftest                # 7 项端到端自检
 python -m vestradar demo                    # 回放演示，不联网
 ```
