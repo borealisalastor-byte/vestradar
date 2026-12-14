@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vestradar"
+version = "0.4.0"
+description = "Real-time SSE dashboard for the 64 Vest Markets perpetual markets: free quotes, explainable signals, on-demand trade plans."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "vestradar contributors" }]
+keywords = ["trading", "monitoring", "dashboard", "perpetuals", "quotes", "signals"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Financial and Insurance Industry",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: Financial :: Investment",
+]
+
+[project.urls]
+Homepage = "https://github.com/borealisalastor-byte/vestradar"
+Issues = "https://github.com/borealisalastor-byte/vestradar/issues"
+
+[project.scripts]
+vestradar = "vestradar.cli:main"
+
+[tool.setuptools]
+packages = ["vestradar"]
+
+[tool.setuptools.package-data]
+vestradar = ["web/*.html"]

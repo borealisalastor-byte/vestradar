@@ -1,0 +1,6990 @@
+{
+ "source": "离线回放（实时快照 + 随机游走合成）",
+ "generated_from": "live snapshot",
+ "frames": [
+  {
+   "clock": "T+0",
+   "quotes": {
+    "AAPL": {
+     "last": 353.9183,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.386,
+     "volume": 41505288.0
+    },
+    "NVDA": {
+     "last": 155.4005,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -5.846,
+     "volume": 386366770.0
+    },
+    "TSLA": {
+     "last": 384.5011,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.249,
+     "volume": 28879850.0
+    },
+    "AMZN": {
+     "last": 252.2842,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.216,
+     "volume": 34073129.0
+    },
+    "GOOGL": {
+     "last": 278.9312,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -1.123,
+     "volume": 33993065.0
+    },
+    "META": {
+     "last": 589.5531,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.347,
+     "volume": 12292315.0
+    },
+    "MSFT": {
+     "last": 496.3963,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.791,
+     "volume": 23293147.0
+    },
+    "COIN": {
+     "last": 102.3852,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.879,
+     "volume": 7297267.0
+    },
+    "ES": {
+     "last": 7171.7035,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7157.75,
+     "change_pct": -0.635,
+     "volume": 1180785.0
+    },
+    "NQ": {
+     "last": 25953.8563,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -1.225,
+     "volume": 1173113.0
+    },
+    "YM": {
+     "last": 49858.5858,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49810.0,
+     "change_pct": -0.404,
+     "volume": 1155676.0
+    },
+    "RTY": {
+     "last": 267.1536,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.532,
+     "volume": 30183172.0
+    },
+    "EUR-USD": {
+     "last": 1.0946,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0941,
+     "change_pct": -0.164,
+     "volume": 1056017.0
+    },
+    "GBP-USD": {
+     "last": 1.3089,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3081,
+     "change_pct": -0.182,
+     "volume": 1142787.0
+    },
+    "GC": {
+     "last": 3572.3848,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.521,
+     "volume": 1153825.0
+    },
+    "SI": {
+     "last": 41.0721,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.436,
+     "volume": 1178058.0
+    },
+    "CL": {
+     "last": 80.5564,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5564,
+     "change_pct": -1.82,
+     "volume": 1141466.0
+    },
+    "NG": {
+     "last": 3.687,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.655,
+     "volume": 1105633.0
+    },
+    "BTC": {
+     "last": 59298.9176,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.187,
+     "volume": 234709.0
+    },
+    "ETH": {
+     "last": 1661.3017,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.672,
+     "volume": 386356.0
+    },
+    "SOL": {
+     "last": 68.7631,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -4.24,
+     "volume": 1487873.0
+    }
+   }
+  },
+  {
+   "clock": "T+1",
+   "quotes": {
+    "AAPL": {
+     "last": 354.0004,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.41,
+     "volume": 41569333.0
+    },
+    "NVDA": {
+     "last": 155.4062,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -5.843,
+     "volume": 386586087.0
+    },
+    "TSLA": {
+     "last": 384.3656,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.284,
+     "volume": 29007153.0
+    },
+    "AMZN": {
+     "last": 252.4495,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.151,
+     "volume": 34123238.0
+    },
+    "GOOGL": {
+     "last": 278.8819,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -1.141,
+     "volume": 34085008.0
+    },
+    "META": {
+     "last": 589.7497,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.314,
+     "volume": 12538387.0
+    },
+    "MSFT": {
+     "last": 496.2918,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.77,
+     "volume": 23422632.0
+    },
+    "COIN": {
+     "last": 102.4304,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.837,
+     "volume": 7502969.0
+    },
+    "ES": {
+     "last": 7173.2689,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7157.75,
+     "change_pct": -0.613,
+     "volume": 1284740.0
+    },
+    "NQ": {
+     "last": 25960.8316,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -1.199,
+     "volume": 1415928.0
+    },
+    "YM": {
+     "last": 49866.755,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49810.0,
+     "change_pct": -0.388,
+     "volume": 1357284.0
+    },
+    "RTY": {
+     "last": 267.2055,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.551,
+     "volume": 30253381.0
+    },
+    "EUR-USD": {
+     "last": 1.0948,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0941,
+     "change_pct": -0.146,
+     "volume": 1117995.0
+    },
+    "GBP-USD": {
+     "last": 1.309,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3081,
+     "change_pct": -0.175,
+     "volume": 1304646.0
+    },
+    "GC": {
+     "last": 3571.6361,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.542,
+     "volume": 1293310.0
+    },
+    "SI": {
+     "last": 41.0806,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.416,
+     "volume": 1254252.0
+    },
+    "CL": {
+     "last": 80.5991,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5564,
+     "change_pct": -1.768,
+     "volume": 1320209.0
+    },
+    "NG": {
+     "last": 3.688,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.683,
+     "volume": 1198206.0
+    },
+    "BTC": {
+     "last": 59313.3975,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.163,
+     "volume": 338668.0
+    },
+    "ETH": {
+     "last": 1662.3331,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.611,
+     "volume": 497185.0
+    },
+    "SOL": {
+     "last": 68.7552,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -4.251,
+     "volume": 1714846.0
+    }
+   }
+  },
+  {
+   "clock": "T+2",
+   "quotes": {
+    "AAPL": {
+     "last": 354.0307,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.418,
+     "volume": 41790208.0
+    },
+    "NVDA": {
+     "last": 155.459,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -5.811,
+     "volume": 386764454.0
+    },
+    "TSLA": {
+     "last": 384.6932,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.199,
+     "volume": 29099801.0
+    },
+    "AMZN": {
+     "last": 252.6063,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.09,
+     "volume": 34224893.0
+    },
+    "GOOGL": {
+     "last": 278.8943,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -1.136,
+     "volume": 34194273.0
+    },
+    "META": {
+     "last": 589.5672,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.344,
+     "volume": 12603067.0
+    },
+    "MSFT": {
+     "last": 496.4855,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.809,
+     "volume": 23521234.0
+    },
+    "COIN": {
+     "last": 102.4559,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.814,
+     "volume": 7673226.0
+    },
+    "ES": {
+     "last": 7171.3611,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7157.75,
+     "change_pct": -0.639,
+     "volume": 1526567.0
+    },
+    "NQ": {
+     "last": 25968.0349,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -1.171,
+     "volume": 1562673.0
+    },
+    "YM": {
+     "last": 49835.5088,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49810.0,
+     "change_pct": -0.45,
+     "volume": 1443850.0
+    },
+    "RTY": {
+     "last": 267.1207,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.52,
+     "volume": 30334209.0
+    },
+    "EUR-USD": {
+     "last": 1.0954,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0941,
+     "change_pct": -0.092,
+     "volume": 1217895.0
+    },
+    "GBP-USD": {
+     "last": 1.3085,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3081,
+     "change_pct": -0.21,
+     "volume": 1392606.0
+    },
+    "GC": {
+     "last": 3571.4388,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.547,
+     "volume": 1382628.0
+    },
+    "SI": {
+     "last": 41.0465,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.498,
+     "volume": 1494279.0
+    },
+    "CL": {
+     "last": 80.6274,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5564,
+     "change_pct": -1.734,
+     "volume": 1454500.0
+    },
+    "NG": {
+     "last": 3.6868,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.65,
+     "volume": 1268974.0
+    },
+    "BTC": {
+     "last": 59364.9972,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.078,
+     "volume": 436350.0
+    },
+    "ETH": {
+     "last": 1662.6921,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.59,
+     "volume": 688101.0
+    },
+    "SOL": {
+     "last": 68.7532,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -4.253,
+     "volume": 1884140.0
+    }
+   }
+  },
+  {
+   "clock": "T+3",
+   "quotes": {
+    "AAPL": {
+     "last": 354.2614,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.484,
+     "volume": 41898895.0
+    },
+    "NVDA": {
+     "last": 155.4982,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -5.787,
+     "volume": 386828209.0
+    },
+    "TSLA": {
+     "last": 384.885,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.149,
+     "volume": 29195481.0
+    },
+    "AMZN": {
+     "last": 252.4454,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.153,
+     "volume": 34397754.0
+    },
+    "GOOGL": {
+     "last": 278.8247,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -1.161,
+     "volume": 34300317.0
+    },
+    "META": {
+     "last": 589.6883,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.324,
+     "volume": 12656382.0
+    },
+    "MSFT": {
+     "last": 496.4273,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.797,
+     "volume": 23625073.0
+    },
+    "COIN": {
+     "last": 102.4439,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.825,
+     "volume": 7758477.0
+    },
+    "ES": {
+     "last": 7171.6574,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7157.75,
+     "change_pct": -0.635,
+     "volume": 1650324.0
+    },
+    "NQ": {
+     "last": 25963.6969,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -1.188,
+     "volume": 1685102.0
+    },
+    "YM": {
+     "last": 49831.4483,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49810.0,
+     "change_pct": -0.459,
+     "volume": 1672038.0
+    },
+    "RTY": {
+     "last": 267.2565,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.571,
+     "volume": 30522453.0
+    },
+    "EUR-USD": {
+     "last": 1.0953,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0941,
+     "change_pct": -0.098,
+     "volume": 1384783.0
+    },
+    "GBP-USD": {
+     "last": 1.3086,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3081,
+     "change_pct": -0.204,
+     "volume": 1446185.0
+    },
+    "GC": {
+     "last": 3571.6969,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.54,
+     "volume": 1614670.0
+    },
+    "SI": {
+     "last": 41.0353,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.525,
+     "volume": 1548531.0
+    },
+    "CL": {
+     "last": 80.5584,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5564,
+     "change_pct": -1.818,
+     "volume": 1631737.0
+    },
+    "NG": {
+     "last": 3.6847,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.594,
+     "volume": 1382755.0
+    },
+    "BTC": {
+     "last": 59368.7364,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.072,
+     "volume": 686221.0
+    },
+    "ETH": {
+     "last": 1663.3427,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.552,
+     "volume": 885502.0
+    },
+    "SOL": {
+     "last": 68.767,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -4.234,
+     "volume": 2114179.0
+    }
+   }
+  },
+  {
+   "clock": "T+4",
+   "quotes": {
+    "AAPL": {
+     "last": 354.2457,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.48,
+     "volume": 42107549.0
+    },
+    "NVDA": {
+     "last": 155.4136,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -5.838,
+     "volume": 387061210.0
+    },
+    "TSLA": {
+     "last": 384.7628,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.181,
+     "volume": 29425648.0
+    },
+    "AMZN": {
+     "last": 252.5531,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.111,
+     "volume": 34621974.0
+    },
+    "GOOGL": {
+     "last": 278.6749,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -1.214,
+     "volume": 34523012.0
+    },
+    "META": {
+     "last": 589.8698,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.294,
+     "volume": 12820943.0
+    },
+    "MSFT": {
+     "last": 496.3068,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.773,
+     "volume": 23791609.0
+    },
+    "COIN": {
+     "last": 102.4191,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.848,
+     "volume": 7930250.0
+    },
+    "ES": {
+     "last": 7174.7941,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7157.75,
+     "change_pct": -0.592,
+     "volume": 1898988.0
+    },
+    "NQ": {
+     "last": 25969.9624,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -1.164,
+     "volume": 1911060.0
+    },
+    "YM": {
+     "last": 49829.0861,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49810.0,
+     "change_pct": -0.463,
+     "volume": 1869046.0
+    },
+    "RTY": {
+     "last": 267.1646,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.536,
+     "volume": 30688643.0
+    },
+    "EUR-USD": {
+     "last": 1.0946,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0941,
+     "change_pct": -0.16,
+     "volume": 1451539.0
+    },
+    "GBP-USD": {
+     "last": 1.3089,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3081,
+     "change_pct": -0.18,
+     "volume": 1646227.0
+    },
+    "GC": {
+     "last": 3573.3639,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.494,
+     "volume": 1760862.0
+    },
+    "SI": {
+     "last": 41.039,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.516,
+     "volume": 1644575.0
+    },
+    "CL": {
+     "last": 80.5479,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5479,
+     "change_pct": -1.831,
+     "volume": 1804638.0
+    },
+    "NG": {
+     "last": 3.6833,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.554,
+     "volume": 1616847.0
+    },
+    "BTC": {
+     "last": 59368.6219,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.072,
+     "volume": 796428.0
+    },
+    "ETH": {
+     "last": 1663.4303,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.547,
+     "volume": 1071130.0
+    },
+    "SOL": {
+     "last": 68.7713,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -4.228,
+     "volume": 2345323.0
+    }
+   }
+  },
+  {
+   "clock": "T+5",
+   "quotes": {
+    "AAPL": {
+     "last": 354.318,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.501,
+     "volume": 42289547.0
+    },
+    "NVDA": {
+     "last": 155.3065,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -5.903,
+     "volume": 387176602.0
+    },
+    "TSLA": {
+     "last": 384.8641,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.155,
+     "volume": 29608828.0
+    },
+    "AMZN": {
+     "last": 252.5829,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.099,
+     "volume": 34833172.0
+    },
+    "GOOGL": {
+     "last": 278.7732,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -1.179,
+     "volume": 34755856.0
+    },
+    "META": {
+     "last": 590.0183,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.269,
+     "volume": 12987565.0
+    },
+    "MSFT": {
+     "last": 496.1899,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.749,
+     "volume": 23904906.0
+    },
+    "COIN": {
+     "last": 102.4466,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.822,
+     "volume": 8147669.0
+    },
+    "ES": {
+     "last": 7177.012,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7157.75,
+     "change_pct": -0.561,
+     "volume": 2118732.0
+    },
+    "NQ": {
+     "last": 25964.5972,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -1.184,
+     "volume": 2016419.0
+    },
+    "YM": {
+     "last": 49787.635,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49787.635,
+     "change_pct": -0.546,
+     "volume": 1952871.0
+    },
+    "RTY": {
+     "last": 267.0932,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.509,
+     "volume": 30781460.0
+    },
+    "EUR-USD": {
+     "last": 1.0947,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0941,
+     "change_pct": -0.152,
+     "volume": 1584336.0
+    },
+    "GBP-USD": {
+     "last": 1.3086,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3081,
+     "change_pct": -0.209,
+     "volume": 1759301.0
+    },
+    "GC": {
+     "last": 3572.3267,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.523,
+     "volume": 1978685.0
+    },
+    "SI": {
+     "last": 41.0546,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.478,
+     "volume": 1709511.0
+    },
+    "CL": {
+     "last": 80.5444,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5444,
+     "change_pct": -1.835,
+     "volume": 1860935.0
+    },
+    "NG": {
+     "last": 3.6836,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.562,
+     "volume": 1808574.0
+    },
+    "BTC": {
+     "last": 59364.2967,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.079,
+     "volume": 960544.0
+    },
+    "ETH": {
+     "last": 1663.0571,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.569,
+     "volume": 1124953.0
+    },
+    "SOL": {
+     "last": 68.811,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -4.173,
+     "volume": 2422499.0
+    }
+   }
+  },
+  {
+   "clock": "T+6",
+   "quotes": {
+    "AAPL": {
+     "last": 354.2913,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.493,
+     "volume": 42505480.0
+    },
+    "NVDA": {
+     "last": 155.3099,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -5.901,
+     "volume": 387274084.0
+    },
+    "TSLA": {
+     "last": 384.8905,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.148,
+     "volume": 29784664.0
+    },
+    "AMZN": {
+     "last": 252.6041,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.091,
+     "volume": 34972468.0
+    },
+    "GOOGL": {
+     "last": 278.6756,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -1.214,
+     "volume": 34967333.0
+    },
+    "META": {
+     "last": 589.7988,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.305,
+     "volume": 13229257.0
+    },
+    "MSFT": {
+     "last": 496.1436,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.74,
+     "volume": 24049935.0
+    },
+    "COIN": {
+     "last": 102.4247,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.842,
+     "volume": 8233406.0
+    },
+    "ES": {
+     "last": 7179.8407,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7157.75,
+     "change_pct": -0.522,
+     "volume": 2311566.0
+    },
+    "NQ": {
+     "last": 25965.2914,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -1.182,
+     "volume": 2102239.0
+    },
+    "YM": {
+     "last": 49785.3846,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49785.3846,
+     "change_pct": -0.551,
+     "volume": 2142334.0
+    },
+    "RTY": {
+     "last": 267.1784,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.541,
+     "volume": 30935544.0
+    },
+    "EUR-USD": {
+     "last": 1.0943,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0941,
+     "change_pct": -0.196,
+     "volume": 1713040.0
+    },
+    "GBP-USD": {
+     "last": 1.3081,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3081,
+     "change_pct": -0.247,
+     "volume": 1967688.0
+    },
+    "GC": {
+     "last": 3572.7711,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.51,
+     "volume": 2215206.0
+    },
+    "SI": {
+     "last": 41.0512,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.487,
+     "volume": 1903986.0
+    },
+    "CL": {
+     "last": 80.5656,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5444,
+     "change_pct": -1.809,
+     "volume": 2036045.0
+    },
+    "NG": {
+     "last": 3.6846,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.59,
+     "volume": 2040567.0
+    },
+    "BTC": {
+     "last": 59345.0689,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.111,
+     "volume": 1186408.0
+    },
+    "ETH": {
+     "last": 1663.5843,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.538,
+     "volume": 1334306.0
+    },
+    "SOL": {
+     "last": 68.8363,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -4.138,
+     "volume": 2602764.0
+    }
+   }
+  },
+  {
+   "clock": "T+7",
+   "quotes": {
+    "AAPL": {
+     "last": 354.2439,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.479,
+     "volume": 42596459.0
+    },
+    "NVDA": {
+     "last": 155.2923,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -5.912,
+     "volume": 387452407.0
+    },
+    "TSLA": {
+     "last": 384.6457,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.211,
+     "volume": 29978196.0
+    },
+    "AMZN": {
+     "last": 252.6474,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.074,
+     "volume": 35218567.0
+    },
+    "GOOGL": {
+     "last": 278.8796,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -1.142,
+     "volume": 35212804.0
+    },
+    "META": {
+     "last": 589.4434,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.365,
+     "volume": 13343336.0
+    },
+    "MSFT": {
+     "last": 496.0729,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.725,
+     "volume": 24281932.0
+    },
+    "COIN": {
+     "last": 102.4452,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.824,
+     "volume": 8299961.0
+    },
+    "ES": {
+     "last": 7178.0133,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7157.75,
+     "change_pct": -0.547,
+     "volume": 2449747.0
+    },
+    "NQ": {
+     "last": 25950.5261,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -1.238,
+     "volume": 2249729.0
+    },
+    "YM": {
+     "last": 49776.11,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49776.11,
+     "change_pct": -0.569,
+     "volume": 2198016.0
+    },
+    "RTY": {
+     "last": 267.1908,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.546,
+     "volume": 31145516.0
+    },
+    "EUR-USD": {
+     "last": 1.0941,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0941,
+     "change_pct": -0.208,
+     "volume": 1797619.0
+    },
+    "GBP-USD": {
+     "last": 1.3076,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3076,
+     "change_pct": -0.279,
+     "volume": 2045788.0
+    },
+    "GC": {
+     "last": 3574.6676,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.458,
+     "volume": 2294941.0
+    },
+    "SI": {
+     "last": 41.0283,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.542,
+     "volume": 2121982.0
+    },
+    "CL": {
+     "last": 80.5609,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5444,
+     "change_pct": -1.815,
+     "volume": 2223919.0
+    },
+    "NG": {
+     "last": 3.686,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.629,
+     "volume": 2280398.0
+    },
+    "BTC": {
+     "last": 59336.9959,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.124,
+     "volume": 1253613.0
+    },
+    "ETH": {
+     "last": 1663.7114,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.53,
+     "volume": 1442340.0
+    },
+    "SOL": {
+     "last": 68.8652,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -4.097,
+     "volume": 2798533.0
+    }
+   }
+  },
+  {
+   "clock": "T+8",
+   "quotes": {
+    "AAPL": {
+     "last": 354.0016,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.41,
+     "volume": 42815184.0
+    },
+    "NVDA": {
+     "last": 155.1656,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -5.989,
+     "volume": 387614401.0
+    },
+    "TSLA": {
+     "last": 384.5211,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.244,
+     "volume": 30197248.0
+    },
+    "AMZN": {
+     "last": 252.8477,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -0.995,
+     "volume": 35448672.0
+    },
+    "GOOGL": {
+     "last": 279.0032,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -1.098,
+     "volume": 35456493.0
+    },
+    "META": {
+     "last": 590.4156,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.202,
+     "volume": 13498181.0
+    },
+    "MSFT": {
+     "last": 495.8121,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.673,
+     "volume": 24439113.0
+    },
+    "COIN": {
+     "last": 102.4186,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.848,
+     "volume": 8450596.0
+    },
+    "ES": {
+     "last": 7176.8392,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7157.75,
+     "change_pct": -0.563,
+     "volume": 2693628.0
+    },
+    "NQ": {
+     "last": 25947.2171,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -1.25,
+     "volume": 2402932.0
+    },
+    "YM": {
+     "last": 49712.5157,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49712.5157,
+     "change_pct": -0.696,
+     "volume": 2360589.0
+    },
+    "RTY": {
+     "last": 267.4365,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.638,
+     "volume": 31293724.0
+    },
+    "EUR-USD": {
+     "last": 1.094,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.094,
+     "change_pct": -0.219,
+     "volume": 1955362.0
+    },
+    "GBP-USD": {
+     "last": 1.3072,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3072,
+     "change_pct": -0.309,
+     "volume": 2178543.0
+    },
+    "GC": {
+     "last": 3581.4991,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.267,
+     "volume": 2398784.0
+    },
+    "SI": {
+     "last": 41.0065,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.595,
+     "volume": 2266614.0
+    },
+    "CL": {
+     "last": 80.6135,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5444,
+     "change_pct": -1.751,
+     "volume": 2437063.0
+    },
+    "NG": {
+     "last": 3.6885,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.696,
+     "volume": 2510509.0
+    },
+    "BTC": {
+     "last": 59292.2122,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.198,
+     "volume": 1341903.0
+    },
+    "ETH": {
+     "last": 1663.898,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.52,
+     "volume": 1615919.0
+    },
+    "SOL": {
+     "last": 68.8935,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -4.058,
+     "volume": 3004390.0
+    }
+   }
+  },
+  {
+   "clock": "T+9",
+   "quotes": {
+    "AAPL": {
+     "last": 353.9721,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.401,
+     "volume": 42869741.0
+    },
+    "NVDA": {
+     "last": 155.179,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -5.981,
+     "volume": 387801808.0
+    },
+    "TSLA": {
+     "last": 384.6118,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.22,
+     "volume": 30311665.0
+    },
+    "AMZN": {
+     "last": 252.7722,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.025,
+     "volume": 35519649.0
+    },
+    "GOOGL": {
+     "last": 279.1103,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -1.06,
+     "volume": 35652671.0
+    },
+    "META": {
+     "last": 590.5925,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.173,
+     "volume": 13598292.0
+    },
+    "MSFT": {
+     "last": 495.9568,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.702,
+     "volume": 24528659.0
+    },
+    "COIN": {
+     "last": 102.3809,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.883,
+     "volume": 8575743.0
+    },
+    "ES": {
+     "last": 7176.3298,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7157.75,
+     "change_pct": -0.57,
+     "volume": 2826308.0
+    },
+    "NQ": {
+     "last": 25941.9483,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -1.27,
+     "volume": 2493785.0
+    },
+    "YM": {
+     "last": 49710.6281,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49710.6281,
+     "change_pct": -0.7,
+     "volume": 2536852.0
+    },
+    "RTY": {
+     "last": 267.3624,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.611,
+     "volume": 31513976.0
+    },
+    "EUR-USD": {
+     "last": 1.0936,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0936,
+     "change_pct": -0.252,
+     "volume": 2127704.0
+    },
+    "GBP-USD": {
+     "last": 1.3075,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3072,
+     "change_pct": -0.293,
+     "volume": 2376697.0
+    },
+    "GC": {
+     "last": 3580.7859,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.287,
+     "volume": 2610886.0
+    },
+    "SI": {
+     "last": 41.0168,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.57,
+     "volume": 2379612.0
+    },
+    "CL": {
+     "last": 80.5993,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5444,
+     "change_pct": -1.768,
+     "volume": 2671616.0
+    },
+    "NG": {
+     "last": 3.6894,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.721,
+     "volume": 2738017.0
+    },
+    "BTC": {
+     "last": 59364.9526,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.078,
+     "volume": 1418690.0
+    },
+    "ETH": {
+     "last": 1663.9606,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.516,
+     "volume": 1717818.0
+    },
+    "SOL": {
+     "last": 68.9322,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -4.004,
+     "volume": 3073793.0
+    }
+   }
+  },
+  {
+   "clock": "T+10",
+   "quotes": {
+    "AAPL": {
+     "last": 354.0361,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.42,
+     "volume": 43077728.0
+    },
+    "NVDA": {
+     "last": 155.1296,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.011,
+     "volume": 387877008.0
+    },
+    "TSLA": {
+     "last": 384.4441,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.264,
+     "volume": 30365216.0
+    },
+    "AMZN": {
+     "last": 252.8492,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -0.995,
+     "volume": 35609835.0
+    },
+    "GOOGL": {
+     "last": 279.0217,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -1.091,
+     "volume": 35896347.0
+    },
+    "META": {
+     "last": 590.1784,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.242,
+     "volume": 13671374.0
+    },
+    "MSFT": {
+     "last": 495.6644,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.643,
+     "volume": 24679216.0
+    },
+    "COIN": {
+     "last": 102.3788,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.885,
+     "volume": 8762880.0
+    },
+    "ES": {
+     "last": 7176.6885,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7157.75,
+     "change_pct": -0.565,
+     "volume": 2897543.0
+    },
+    "NQ": {
+     "last": 25945.1714,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -1.258,
+     "volume": 2551273.0
+    },
+    "YM": {
+     "last": 49690.7375,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.74,
+     "volume": 2700601.0
+    },
+    "RTY": {
+     "last": 267.3265,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.597,
+     "volume": 31593287.0
+    },
+    "EUR-USD": {
+     "last": 1.0937,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0936,
+     "change_pct": -0.243,
+     "volume": 2345747.0
+    },
+    "GBP-USD": {
+     "last": 1.3077,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3072,
+     "change_pct": -0.271,
+     "volume": 2624757.0
+    },
+    "GC": {
+     "last": 3581.2877,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.273,
+     "volume": 2673275.0
+    },
+    "SI": {
+     "last": 41.0139,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.577,
+     "volume": 2619911.0
+    },
+    "CL": {
+     "last": 80.5527,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5444,
+     "change_pct": -1.825,
+     "volume": 2786981.0
+    },
+    "NG": {
+     "last": 3.6899,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.735,
+     "volume": 2881409.0
+    },
+    "BTC": {
+     "last": 59343.0704,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.114,
+     "volume": 1588876.0
+    },
+    "ETH": {
+     "last": 1663.9015,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.519,
+     "volume": 1770468.0
+    },
+    "SOL": {
+     "last": 68.9181,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -4.024,
+     "volume": 3160047.0
+    }
+   }
+  },
+  {
+   "clock": "T+11",
+   "quotes": {
+    "AAPL": {
+     "last": 353.8083,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.355,
+     "volume": 43218518.0
+    },
+    "NVDA": {
+     "last": 155.1258,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.013,
+     "volume": 387966034.0
+    },
+    "TSLA": {
+     "last": 384.3072,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.299,
+     "volume": 30448232.0
+    },
+    "AMZN": {
+     "last": 252.8337,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.001,
+     "volume": 35838472.0
+    },
+    "GOOGL": {
+     "last": 279.0203,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -1.092,
+     "volume": 36106688.0
+    },
+    "META": {
+     "last": 590.0633,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.261,
+     "volume": 13847251.0
+    },
+    "MSFT": {
+     "last": 495.3335,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.575,
+     "volume": 24810118.0
+    },
+    "COIN": {
+     "last": 102.3444,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.916,
+     "volume": 9009416.0
+    },
+    "ES": {
+     "last": 7174.9481,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7157.75,
+     "change_pct": -0.59,
+     "volume": 3108507.0
+    },
+    "NQ": {
+     "last": 25944.1335,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -1.262,
+     "volume": 2750160.0
+    },
+    "YM": {
+     "last": 49729.0953,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.663,
+     "volume": 2906198.0
+    },
+    "RTY": {
+     "last": 267.3642,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.611,
+     "volume": 31822596.0
+    },
+    "EUR-USD": {
+     "last": 1.0934,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0934,
+     "change_pct": -0.276,
+     "volume": 2571715.0
+    },
+    "GBP-USD": {
+     "last": 1.3075,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3072,
+     "change_pct": -0.292,
+     "volume": 2827803.0
+    },
+    "GC": {
+     "last": 3579.2785,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.329,
+     "volume": 2804424.0
+    },
+    "SI": {
+     "last": 41.013,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.579,
+     "volume": 2738254.0
+    },
+    "CL": {
+     "last": 80.5421,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.838,
+     "volume": 2930749.0
+    },
+    "NG": {
+     "last": 3.6911,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.768,
+     "volume": 3059151.0
+    },
+    "BTC": {
+     "last": 59344.3632,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.112,
+     "volume": 1763680.0
+    },
+    "ETH": {
+     "last": 1664.0584,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.51,
+     "volume": 1953686.0
+    },
+    "SOL": {
+     "last": 68.9756,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.944,
+     "volume": 3277610.0
+    }
+   }
+  },
+  {
+   "clock": "T+12",
+   "quotes": {
+    "AAPL": {
+     "last": 353.7219,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.33,
+     "volume": 43375134.0
+    },
+    "NVDA": {
+     "last": 155.0663,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.049,
+     "volume": 388093952.0
+    },
+    "TSLA": {
+     "last": 384.5002,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.249,
+     "volume": 30638482.0
+    },
+    "AMZN": {
+     "last": 252.8336,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.001,
+     "volume": 36040820.0
+    },
+    "GOOGL": {
+     "last": 279.0412,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -1.084,
+     "volume": 36279767.0
+    },
+    "META": {
+     "last": 590.0577,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.262,
+     "volume": 14045010.0
+    },
+    "MSFT": {
+     "last": 495.3262,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.574,
+     "volume": 24870209.0
+    },
+    "COIN": {
+     "last": 102.3806,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.883,
+     "volume": 9098505.0
+    },
+    "ES": {
+     "last": 7174.1374,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7157.75,
+     "change_pct": -0.601,
+     "volume": 3208684.0
+    },
+    "NQ": {
+     "last": 25947.0457,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -1.251,
+     "volume": 2981288.0
+    },
+    "YM": {
+     "last": 49709.3365,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.702,
+     "volume": 3149625.0
+    },
+    "RTY": {
+     "last": 267.3298,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.598,
+     "volume": 31986191.0
+    },
+    "EUR-USD": {
+     "last": 1.0939,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0934,
+     "change_pct": -0.226,
+     "volume": 2783621.0
+    },
+    "GBP-USD": {
+     "last": 1.3075,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3072,
+     "change_pct": -0.293,
+     "volume": 2893042.0
+    },
+    "GC": {
+     "last": 3577.5514,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.377,
+     "volume": 2863446.0
+    },
+    "SI": {
+     "last": 40.999,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.613,
+     "volume": 2974285.0
+    },
+    "CL": {
+     "last": 80.5592,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.817,
+     "volume": 3014574.0
+    },
+    "NG": {
+     "last": 3.6924,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.802,
+     "volume": 3208256.0
+    },
+    "BTC": {
+     "last": 59338.8487,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.121,
+     "volume": 2002734.0
+    },
+    "ETH": {
+     "last": 1663.9285,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.518,
+     "volume": 2087827.0
+    },
+    "SOL": {
+     "last": 68.9436,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.988,
+     "volume": 3400725.0
+    }
+   }
+  },
+  {
+   "clock": "T+13",
+   "quotes": {
+    "AAPL": {
+     "last": 353.6939,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.322,
+     "volume": 43482284.0
+    },
+    "NVDA": {
+     "last": 155.0271,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.073,
+     "volume": 388200658.0
+    },
+    "TSLA": {
+     "last": 384.3573,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.286,
+     "volume": 30831802.0
+    },
+    "AMZN": {
+     "last": 252.8294,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.003,
+     "volume": 36139825.0
+    },
+    "GOOGL": {
+     "last": 279.0569,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -1.079,
+     "volume": 36338322.0
+    },
+    "META": {
+     "last": 590.2494,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.23,
+     "volume": 14173001.0
+    },
+    "MSFT": {
+     "last": 495.5686,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.623,
+     "volume": 25099718.0
+    },
+    "COIN": {
+     "last": 102.3805,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.883,
+     "volume": 9346259.0
+    },
+    "ES": {
+     "last": 7173.3329,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7157.75,
+     "change_pct": -0.612,
+     "volume": 3447576.0
+    },
+    "NQ": {
+     "last": 25964.714,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -1.184,
+     "volume": 3117191.0
+    },
+    "YM": {
+     "last": 49726.2284,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.669,
+     "volume": 3295147.0
+    },
+    "RTY": {
+     "last": 267.3987,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.624,
+     "volume": 32140863.0
+    },
+    "EUR-USD": {
+     "last": 1.0939,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0934,
+     "change_pct": -0.23,
+     "volume": 3021075.0
+    },
+    "GBP-USD": {
+     "last": 1.3074,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3072,
+     "change_pct": -0.3,
+     "volume": 3138806.0
+    },
+    "GC": {
+     "last": 3576.1656,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.416,
+     "volume": 3076786.0
+    },
+    "SI": {
+     "last": 40.9934,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.627,
+     "volume": 3149135.0
+    },
+    "CL": {
+     "last": 80.5507,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.827,
+     "volume": 3155712.0
+    },
+    "NG": {
+     "last": 3.6925,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.805,
+     "volume": 3363875.0
+    },
+    "BTC": {
+     "last": 59345.342,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.111,
+     "volume": 2077600.0
+    },
+    "ETH": {
+     "last": 1663.1202,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.565,
+     "volume": 2228938.0
+    },
+    "SOL": {
+     "last": 68.9562,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.971,
+     "volume": 3503151.0
+    }
+   }
+  },
+  {
+   "clock": "T+14",
+   "quotes": {
+    "AAPL": {
+     "last": 353.5815,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.29,
+     "volume": 43687878.0
+    },
+    "NVDA": {
+     "last": 154.9991,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.09,
+     "volume": 388356811.0
+    },
+    "TSLA": {
+     "last": 384.6898,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.2,
+     "volume": 31028659.0
+    },
+    "AMZN": {
+     "last": 252.8261,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.004,
+     "volume": 36237507.0
+    },
+    "GOOGL": {
+     "last": 279.2126,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -1.024,
+     "volume": 36545184.0
+    },
+    "META": {
+     "last": 590.5355,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.182,
+     "volume": 14347996.0
+    },
+    "MSFT": {
+     "last": 495.481,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.605,
+     "volume": 25286726.0
+    },
+    "COIN": {
+     "last": 102.4026,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.863,
+     "volume": 9509237.0
+    },
+    "ES": {
+     "last": 7170.3546,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7157.75,
+     "change_pct": -0.653,
+     "volume": 3648246.0
+    },
+    "NQ": {
+     "last": 25957.7066,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -1.21,
+     "volume": 3205154.0
+    },
+    "YM": {
+     "last": 49726.5465,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.668,
+     "volume": 3528291.0
+    },
+    "RTY": {
+     "last": 267.6597,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.722,
+     "volume": 32366619.0
+    },
+    "EUR-USD": {
+     "last": 1.094,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0934,
+     "change_pct": -0.218,
+     "volume": 3125263.0
+    },
+    "GBP-USD": {
+     "last": 1.3074,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3072,
+     "change_pct": -0.297,
+     "volume": 3273845.0
+    },
+    "GC": {
+     "last": 3575.75,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.427,
+     "volume": 3235115.0
+    },
+    "SI": {
+     "last": 40.9887,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.638,
+     "volume": 3213633.0
+    },
+    "CL": {
+     "last": 80.587,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.783,
+     "volume": 3315837.0
+    },
+    "NG": {
+     "last": 3.6935,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.832,
+     "volume": 3540097.0
+    },
+    "BTC": {
+     "last": 59328.8056,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.138,
+     "volume": 2169726.0
+    },
+    "ETH": {
+     "last": 1663.5947,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.537,
+     "volume": 2347678.0
+    },
+    "SOL": {
+     "last": 68.9547,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.973,
+     "volume": 3568021.0
+    }
+   }
+  },
+  {
+   "clock": "T+15",
+   "quotes": {
+    "AAPL": {
+     "last": 353.345,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.222,
+     "volume": 43761835.0
+    },
+    "NVDA": {
+     "last": 155.0267,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.073,
+     "volume": 388560562.0
+    },
+    "TSLA": {
+     "last": 384.5145,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.245,
+     "volume": 31121292.0
+    },
+    "AMZN": {
+     "last": 252.7655,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.028,
+     "volume": 36449483.0
+    },
+    "GOOGL": {
+     "last": 279.2472,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -1.011,
+     "volume": 36668974.0
+    },
+    "META": {
+     "last": 590.182,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.241,
+     "volume": 14463074.0
+    },
+    "MSFT": {
+     "last": 495.0514,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.518,
+     "volume": 25446448.0
+    },
+    "COIN": {
+     "last": 102.4006,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.864,
+     "volume": 9644767.0
+    },
+    "ES": {
+     "last": 7164.7082,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7157.75,
+     "change_pct": -0.731,
+     "volume": 3772098.0
+    },
+    "NQ": {
+     "last": 25972.9019,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -1.153,
+     "volume": 3270856.0
+    },
+    "YM": {
+     "last": 49746.9273,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.627,
+     "volume": 3594896.0
+    },
+    "RTY": {
+     "last": 267.5607,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.685,
+     "volume": 32553684.0
+    },
+    "EUR-USD": {
+     "last": 1.0938,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0934,
+     "change_pct": -0.234,
+     "volume": 3235037.0
+    },
+    "GBP-USD": {
+     "last": 1.3074,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3072,
+     "change_pct": -0.295,
+     "volume": 3366497.0
+    },
+    "GC": {
+     "last": 3575.2587,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.441,
+     "volume": 3417535.0
+    },
+    "SI": {
+     "last": 40.9993,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.612,
+     "volume": 3408633.0
+    },
+    "CL": {
+     "last": 80.5988,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.769,
+     "volume": 3504634.0
+    },
+    "NG": {
+     "last": 3.6933,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.828,
+     "volume": 3661657.0
+    },
+    "BTC": {
+     "last": 59340.0736,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.119,
+     "volume": 2364921.0
+    },
+    "ETH": {
+     "last": 1663.4007,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.549,
+     "volume": 2539533.0
+    },
+    "SOL": {
+     "last": 68.9636,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.96,
+     "volume": 3731876.0
+    }
+   }
+  },
+  {
+   "clock": "T+16",
+   "quotes": {
+    "AAPL": {
+     "last": 353.6013,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.295,
+     "volume": 43994511.0
+    },
+    "NVDA": {
+     "last": 154.9636,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.111,
+     "volume": 388698160.0
+    },
+    "TSLA": {
+     "last": 384.552,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.236,
+     "volume": 31234816.0
+    },
+    "AMZN": {
+     "last": 252.6943,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.056,
+     "volume": 36579401.0
+    },
+    "GOOGL": {
+     "last": 279.4372,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -0.944,
+     "volume": 36768635.0
+    },
+    "META": {
+     "last": 590.0072,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.271,
+     "volume": 14585413.0
+    },
+    "MSFT": {
+     "last": 494.9418,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.496,
+     "volume": 25575570.0
+    },
+    "COIN": {
+     "last": 102.4261,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.841,
+     "volume": 9772283.0
+    },
+    "ES": {
+     "last": 7165.8032,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7157.75,
+     "change_pct": -0.716,
+     "volume": 3981514.0
+    },
+    "NQ": {
+     "last": 25983.9116,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -1.111,
+     "volume": 3428968.0
+    },
+    "YM": {
+     "last": 49758.52,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.604,
+     "volume": 3680214.0
+    },
+    "RTY": {
+     "last": 267.4577,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.646,
+     "volume": 32755474.0
+    },
+    "EUR-USD": {
+     "last": 1.0941,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0934,
+     "change_pct": -0.213,
+     "volume": 3289483.0
+    },
+    "GBP-USD": {
+     "last": 1.3072,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3072,
+     "change_pct": -0.314,
+     "volume": 3519625.0
+    },
+    "GC": {
+     "last": 3573.7008,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.485,
+     "volume": 3660818.0
+    },
+    "SI": {
+     "last": 40.9942,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.625,
+     "volume": 3588874.0
+    },
+    "CL": {
+     "last": 80.6022,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.765,
+     "volume": 3663997.0
+    },
+    "NG": {
+     "last": 3.6929,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.816,
+     "volume": 3869269.0
+    },
+    "BTC": {
+     "last": 59347.4654,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.107,
+     "volume": 2562333.0
+    },
+    "ETH": {
+     "last": 1663.5216,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.542,
+     "volume": 2769347.0
+    },
+    "SOL": {
+     "last": 68.993,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.919,
+     "volume": 3810651.0
+    }
+   }
+  },
+  {
+   "clock": "T+17",
+   "quotes": {
+    "AAPL": {
+     "last": 353.8242,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.359,
+     "volume": 44193669.0
+    },
+    "NVDA": {
+     "last": 154.9031,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.148,
+     "volume": 388792250.0
+    },
+    "TSLA": {
+     "last": 384.3486,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.288,
+     "volume": 31437887.0
+    },
+    "AMZN": {
+     "last": 252.3222,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.201,
+     "volume": 36708277.0
+    },
+    "GOOGL": {
+     "last": 279.3811,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -0.964,
+     "volume": 36886198.0
+    },
+    "META": {
+     "last": 590.763,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.144,
+     "volume": 14734146.0
+    },
+    "MSFT": {
+     "last": 494.8134,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.47,
+     "volume": 25733038.0
+    },
+    "COIN": {
+     "last": 102.4005,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.865,
+     "volume": 10005279.0
+    },
+    "ES": {
+     "last": 7156.1275,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7156.1275,
+     "change_pct": -0.85,
+     "volume": 4113636.0
+    },
+    "NQ": {
+     "last": 25999.4289,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -1.052,
+     "volume": 3649669.0
+    },
+    "YM": {
+     "last": 49701.1264,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.719,
+     "volume": 3891396.0
+    },
+    "RTY": {
+     "last": 267.7039,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.739,
+     "volume": 32997031.0
+    },
+    "EUR-USD": {
+     "last": 1.0923,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0923,
+     "change_pct": -0.371,
+     "volume": 3467538.0
+    },
+    "GBP-USD": {
+     "last": 1.3054,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3054,
+     "change_pct": -0.45,
+     "volume": 3730076.0
+    },
+    "GC": {
+     "last": 3572.9658,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.505,
+     "volume": 3795140.0
+    },
+    "SI": {
+     "last": 40.9765,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.668,
+     "volume": 3787120.0
+    },
+    "CL": {
+     "last": 80.6212,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.741,
+     "volume": 3912199.0
+    },
+    "NG": {
+     "last": 3.6915,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.778,
+     "volume": 3960142.0
+    },
+    "BTC": {
+     "last": 59369.5939,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.071,
+     "volume": 2697322.0
+    },
+    "ETH": {
+     "last": 1662.5181,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.6,
+     "volume": 2831189.0
+    },
+    "SOL": {
+     "last": 69.1467,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.705,
+     "volume": 3922340.0
+    }
+   }
+  },
+  {
+   "clock": "T+18",
+   "quotes": {
+    "AAPL": {
+     "last": 353.9586,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.398,
+     "volume": 44398856.0
+    },
+    "NVDA": {
+     "last": 154.955,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.116,
+     "volume": 388878137.0
+    },
+    "TSLA": {
+     "last": 384.4865,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.253,
+     "volume": 31604700.0
+    },
+    "AMZN": {
+     "last": 252.3596,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.187,
+     "volume": 36940136.0
+    },
+    "GOOGL": {
+     "last": 279.4267,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -0.948,
+     "volume": 36973106.0
+    },
+    "META": {
+     "last": 590.7854,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.14,
+     "volume": 14827619.0
+    },
+    "MSFT": {
+     "last": 494.8387,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.475,
+     "volume": 25901995.0
+    },
+    "COIN": {
+     "last": 102.4572,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.812,
+     "volume": 10100071.0
+    },
+    "ES": {
+     "last": 7156.9367,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7156.1275,
+     "change_pct": -0.839,
+     "volume": 4198138.0
+    },
+    "NQ": {
+     "last": 26006.2019,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -1.026,
+     "volume": 3851170.0
+    },
+    "YM": {
+     "last": 49692.8066,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.735,
+     "volume": 4104821.0
+    },
+    "RTY": {
+     "last": 267.813,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.78,
+     "volume": 33142929.0
+    },
+    "EUR-USD": {
+     "last": 1.0923,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0923,
+     "change_pct": -0.376,
+     "volume": 3700388.0
+    },
+    "GBP-USD": {
+     "last": 1.3064,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3054,
+     "change_pct": -0.377,
+     "volume": 3848491.0
+    },
+    "GC": {
+     "last": 3569.9649,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.589,
+     "volume": 3941663.0
+    },
+    "SI": {
+     "last": 40.9659,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.693,
+     "volume": 3881321.0
+    },
+    "CL": {
+     "last": 80.6864,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.662,
+     "volume": 4122482.0
+    },
+    "NG": {
+     "last": 3.6925,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.805,
+     "volume": 4087138.0
+    },
+    "BTC": {
+     "last": 59344.9999,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.111,
+     "volume": 2802232.0
+    },
+    "ETH": {
+     "last": 1662.3973,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.607,
+     "volume": 3079238.0
+    },
+    "SOL": {
+     "last": 69.137,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.719,
+     "volume": 3974516.0
+    }
+   }
+  },
+  {
+   "clock": "T+19",
+   "quotes": {
+    "AAPL": {
+     "last": 353.8823,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.376,
+     "volume": 44543385.0
+    },
+    "NVDA": {
+     "last": 154.8878,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.157,
+     "volume": 389070794.0
+    },
+    "TSLA": {
+     "last": 384.66,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.208,
+     "volume": 31775915.0
+    },
+    "AMZN": {
+     "last": 252.388,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.175,
+     "volume": 37054497.0
+    },
+    "GOOGL": {
+     "last": 279.4744,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -0.931,
+     "volume": 37074990.0
+    },
+    "META": {
+     "last": 590.9548,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.112,
+     "volume": 15005012.0
+    },
+    "MSFT": {
+     "last": 494.6855,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.444,
+     "volume": 26150619.0
+    },
+    "COIN": {
+     "last": 102.4526,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.817,
+     "volume": 10180201.0
+    },
+    "ES": {
+     "last": 7160.0217,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7156.1275,
+     "change_pct": -0.796,
+     "volume": 4402214.0
+    },
+    "NQ": {
+     "last": 26023.0643,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -0.962,
+     "volume": 4070406.0
+    },
+    "YM": {
+     "last": 49693.0845,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.735,
+     "volume": 4319239.0
+    },
+    "RTY": {
+     "last": 267.8775,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.804,
+     "volume": 33336234.0
+    },
+    "EUR-USD": {
+     "last": 1.0924,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0923,
+     "change_pct": -0.362,
+     "volume": 3769822.0
+    },
+    "GBP-USD": {
+     "last": 1.3058,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3054,
+     "change_pct": -0.416,
+     "volume": 4089590.0
+    },
+    "GC": {
+     "last": 3570.1403,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.584,
+     "volume": 4108990.0
+    },
+    "SI": {
+     "last": 40.9736,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.675,
+     "volume": 4089185.0
+    },
+    "CL": {
+     "last": 80.6676,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.685,
+     "volume": 4255877.0
+    },
+    "NG": {
+     "last": 3.693,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.818,
+     "volume": 4302403.0
+    },
+    "BTC": {
+     "last": 59340.478,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.119,
+     "volume": 2893914.0
+    },
+    "ETH": {
+     "last": 1661.7133,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.648,
+     "volume": 3160748.0
+    },
+    "SOL": {
+     "last": 69.1291,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.73,
+     "volume": 4190917.0
+    }
+   }
+  },
+  {
+   "clock": "T+20",
+   "quotes": {
+    "AAPL": {
+     "last": 353.8421,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.364,
+     "volume": 44608590.0
+    },
+    "NVDA": {
+     "last": 154.9313,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.131,
+     "volume": 389181934.0
+    },
+    "TSLA": {
+     "last": 384.4512,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.262,
+     "volume": 31897856.0
+    },
+    "AMZN": {
+     "last": 252.4166,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.164,
+     "volume": 37241916.0
+    },
+    "GOOGL": {
+     "last": 279.5514,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -0.903,
+     "volume": 37217342.0
+    },
+    "META": {
+     "last": 591.0823,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.091,
+     "volume": 15248394.0
+    },
+    "MSFT": {
+     "last": 494.807,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.468,
+     "volume": 26203089.0
+    },
+    "COIN": {
+     "last": 102.4069,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.859,
+     "volume": 10305627.0
+    },
+    "ES": {
+     "last": 7159.5625,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7156.1275,
+     "change_pct": -0.803,
+     "volume": 4565037.0
+    },
+    "NQ": {
+     "last": 26016.5846,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -0.986,
+     "volume": 4212024.0
+    },
+    "YM": {
+     "last": 49746.9352,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.627,
+     "volume": 4529129.0
+    },
+    "RTY": {
+     "last": 267.8965,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.811,
+     "volume": 33427580.0
+    },
+    "EUR-USD": {
+     "last": 1.0922,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0922,
+     "change_pct": -0.384,
+     "volume": 3895020.0
+    },
+    "GBP-USD": {
+     "last": 1.3056,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3054,
+     "change_pct": -0.435,
+     "volume": 4247543.0
+    },
+    "GC": {
+     "last": 3569.8018,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.593,
+     "volume": 4237430.0
+    },
+    "SI": {
+     "last": 40.986,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.645,
+     "volume": 4272523.0
+    },
+    "CL": {
+     "last": 80.6669,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.686,
+     "volume": 4452165.0
+    },
+    "NG": {
+     "last": 3.6938,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.841,
+     "volume": 4418283.0
+    },
+    "BTC": {
+     "last": 59365.571,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.077,
+     "volume": 3088672.0
+    },
+    "ETH": {
+     "last": 1661.4601,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.662,
+     "volume": 3277080.0
+    },
+    "SOL": {
+     "last": 69.134,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.723,
+     "volume": 4269082.0
+    }
+   }
+  },
+  {
+   "clock": "T+21",
+   "quotes": {
+    "AAPL": {
+     "last": 353.7938,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.35,
+     "volume": 44677469.0
+    },
+    "NVDA": {
+     "last": 154.8938,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.153,
+     "volume": 389267909.0
+    },
+    "TSLA": {
+     "last": 384.2613,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.311,
+     "volume": 32028312.0
+    },
+    "AMZN": {
+     "last": 252.4781,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.14,
+     "volume": 37309936.0
+    },
+    "GOOGL": {
+     "last": 279.4395,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -0.943,
+     "volume": 37312659.0
+    },
+    "META": {
+     "last": 591.1409,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.081,
+     "volume": 15379762.0
+    },
+    "MSFT": {
+     "last": 494.8816,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.484,
+     "volume": 26267625.0
+    },
+    "COIN": {
+     "last": 102.4401,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.828,
+     "volume": 10457940.0
+    },
+    "ES": {
+     "last": 7158.2964,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7156.1275,
+     "change_pct": -0.82,
+     "volume": 4744486.0
+    },
+    "NQ": {
+     "last": 26018.3669,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -0.98,
+     "volume": 4339213.0
+    },
+    "YM": {
+     "last": 49714.7428,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.692,
+     "volume": 4645411.0
+    },
+    "RTY": {
+     "last": 267.8824,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.806,
+     "volume": 33557721.0
+    },
+    "EUR-USD": {
+     "last": 1.0922,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0922,
+     "change_pct": -0.381,
+     "volume": 4084996.0
+    },
+    "GBP-USD": {
+     "last": 1.3064,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3054,
+     "change_pct": -0.374,
+     "volume": 4429589.0
+    },
+    "GC": {
+     "last": 3569.5518,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.6,
+     "volume": 4409151.0
+    },
+    "SI": {
+     "last": 40.9988,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.614,
+     "volume": 4390970.0
+    },
+    "CL": {
+     "last": 80.6698,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.682,
+     "volume": 4632310.0
+    },
+    "NG": {
+     "last": 3.6948,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.868,
+     "volume": 4570155.0
+    },
+    "BTC": {
+     "last": 59378.0724,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.057,
+     "volume": 3296383.0
+    },
+    "ETH": {
+     "last": 1661.8239,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.641,
+     "volume": 3358748.0
+    },
+    "SOL": {
+     "last": 69.1045,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.764,
+     "volume": 4472384.0
+    }
+   }
+  },
+  {
+   "clock": "T+22",
+   "quotes": {
+    "AAPL": {
+     "last": 353.9219,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.387,
+     "volume": 44797982.0
+    },
+    "NVDA": {
+     "last": 154.8546,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.177,
+     "volume": 389417992.0
+    },
+    "TSLA": {
+     "last": 384.3951,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.276,
+     "volume": 32275668.0
+    },
+    "AMZN": {
+     "last": 252.5866,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.098,
+     "volume": 37463143.0
+    },
+    "GOOGL": {
+     "last": 279.3995,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -0.957,
+     "volume": 37402099.0
+    },
+    "META": {
+     "last": 590.7579,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.145,
+     "volume": 15618740.0
+    },
+    "MSFT": {
+     "last": 494.8011,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.467,
+     "volume": 26334273.0
+    },
+    "COIN": {
+     "last": 102.423,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.844,
+     "volume": 10556860.0
+    },
+    "ES": {
+     "last": 7154.8595,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7154.8595,
+     "change_pct": -0.868,
+     "volume": 4860323.0
+    },
+    "NQ": {
+     "last": 26011.8759,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -1.004,
+     "volume": 4575025.0
+    },
+    "YM": {
+     "last": 49702.226,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.717,
+     "volume": 4720217.0
+    },
+    "RTY": {
+     "last": 267.9623,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.836,
+     "volume": 33802437.0
+    },
+    "EUR-USD": {
+     "last": 1.0928,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0922,
+     "change_pct": -0.331,
+     "volume": 4243681.0
+    },
+    "GBP-USD": {
+     "last": 1.3071,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3054,
+     "change_pct": -0.317,
+     "volume": 4591735.0
+    },
+    "GC": {
+     "last": 3568.641,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.625,
+     "volume": 4641017.0
+    },
+    "SI": {
+     "last": 40.9947,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.624,
+     "volume": 4639397.0
+    },
+    "CL": {
+     "last": 80.6856,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.663,
+     "volume": 4706840.0
+    },
+    "NG": {
+     "last": 3.6932,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.825,
+     "volume": 4785085.0
+    },
+    "BTC": {
+     "last": 59367.4626,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.074,
+     "volume": 3394556.0
+    },
+    "ETH": {
+     "last": 1663.0275,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.571,
+     "volume": 3523465.0
+    },
+    "SOL": {
+     "last": 69.112,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.754,
+     "volume": 4631956.0
+    }
+   }
+  },
+  {
+   "clock": "T+23",
+   "quotes": {
+    "AAPL": {
+     "last": 353.8525,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.367,
+     "volume": 44863236.0
+    },
+    "NVDA": {
+     "last": 154.8882,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.157,
+     "volume": 389665393.0
+    },
+    "TSLA": {
+     "last": 384.4121,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.272,
+     "volume": 32513557.0
+    },
+    "AMZN": {
+     "last": 252.5454,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.114,
+     "volume": 37647390.0
+    },
+    "GOOGL": {
+     "last": 279.3292,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -0.982,
+     "volume": 37599635.0
+    },
+    "META": {
+     "last": 590.5544,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.179,
+     "volume": 15829503.0
+    },
+    "MSFT": {
+     "last": 494.9585,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.499,
+     "volume": 26387543.0
+    },
+    "COIN": {
+     "last": 102.4356,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.832,
+     "volume": 10635457.0
+    },
+    "ES": {
+     "last": 7157.5367,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7154.8595,
+     "change_pct": -0.831,
+     "volume": 4987599.0
+    },
+    "NQ": {
+     "last": 26006.791,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -1.024,
+     "volume": 4728979.0
+    },
+    "YM": {
+     "last": 49697.6661,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.726,
+     "volume": 4822948.0
+    },
+    "RTY": {
+     "last": 267.8858,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.807,
+     "volume": 33980778.0
+    },
+    "EUR-USD": {
+     "last": 1.0926,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0922,
+     "change_pct": -0.344,
+     "volume": 4301254.0
+    },
+    "GBP-USD": {
+     "last": 1.307,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3054,
+     "change_pct": -0.326,
+     "volume": 4833601.0
+    },
+    "GC": {
+     "last": 3568.0258,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.643,
+     "volume": 4811035.0
+    },
+    "SI": {
+     "last": 40.9801,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.659,
+     "volume": 4814157.0
+    },
+    "CL": {
+     "last": 80.691,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.656,
+     "volume": 4894702.0
+    },
+    "NG": {
+     "last": 3.6933,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.828,
+     "volume": 4932243.0
+    },
+    "BTC": {
+     "last": 59332.9022,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.131,
+     "volume": 3643479.0
+    },
+    "ETH": {
+     "last": 1663.6291,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.535,
+     "volume": 3655269.0
+    },
+    "SOL": {
+     "last": 69.0718,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.81,
+     "volume": 4768747.0
+    }
+   }
+  },
+  {
+   "clock": "T+24",
+   "quotes": {
+    "AAPL": {
+     "last": 353.6063,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.297,
+     "volume": 45018430.0
+    },
+    "NVDA": {
+     "last": 154.8406,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.186,
+     "volume": 389820393.0
+    },
+    "TSLA": {
+     "last": 384.1465,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.341,
+     "volume": 32627695.0
+    },
+    "AMZN": {
+     "last": 252.6244,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.083,
+     "volume": 37708326.0
+    },
+    "GOOGL": {
+     "last": 279.2972,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -0.994,
+     "volume": 37796037.0
+    },
+    "META": {
+     "last": 590.1165,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.252,
+     "volume": 15999008.0
+    },
+    "MSFT": {
+     "last": 494.9603,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.5,
+     "volume": 26556230.0
+    },
+    "COIN": {
+     "last": 102.405,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.86,
+     "volume": 10699417.0
+    },
+    "ES": {
+     "last": 7159.4735,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7154.8595,
+     "change_pct": -0.804,
+     "volume": 5138126.0
+    },
+    "NQ": {
+     "last": 26013.7584,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -0.997,
+     "volume": 4858324.0
+    },
+    "YM": {
+     "last": 49723.1335,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.675,
+     "volume": 4978192.0
+    },
+    "RTY": {
+     "last": 267.932,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.825,
+     "volume": 34078608.0
+    },
+    "EUR-USD": {
+     "last": 1.0925,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0922,
+     "change_pct": -0.356,
+     "volume": 4398428.0
+    },
+    "GBP-USD": {
+     "last": 1.3075,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3054,
+     "change_pct": -0.294,
+     "volume": 4897289.0
+    },
+    "GC": {
+     "last": 3570.7927,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.565,
+     "volume": 4994176.0
+    },
+    "SI": {
+     "last": 40.9603,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.707,
+     "volume": 5037456.0
+    },
+    "CL": {
+     "last": 80.6461,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.711,
+     "volume": 4989058.0
+    },
+    "NG": {
+     "last": 3.6944,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.858,
+     "volume": 5131568.0
+    },
+    "BTC": {
+     "last": 59291.9712,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.199,
+     "volume": 3713191.0
+    },
+    "ETH": {
+     "last": 1663.1168,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.565,
+     "volume": 3863741.0
+    },
+    "SOL": {
+     "last": 69.0931,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.78,
+     "volume": 5008942.0
+    }
+   }
+  },
+  {
+   "clock": "T+25",
+   "quotes": {
+    "AAPL": {
+     "last": 353.7143,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.328,
+     "volume": 45068545.0
+    },
+    "NVDA": {
+     "last": 154.8424,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.185,
+     "volume": 389935346.0
+    },
+    "TSLA": {
+     "last": 384.26,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.311,
+     "volume": 32690222.0
+    },
+    "AMZN": {
+     "last": 252.7527,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.033,
+     "volume": 37837777.0
+    },
+    "GOOGL": {
+     "last": 279.1873,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -1.033,
+     "volume": 37917336.0
+    },
+    "META": {
+     "last": 590.0621,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.261,
+     "volume": 16055234.0
+    },
+    "MSFT": {
+     "last": 494.933,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.494,
+     "volume": 26785933.0
+    },
+    "COIN": {
+     "last": 102.3901,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.874,
+     "volume": 10936204.0
+    },
+    "ES": {
+     "last": 7162.227,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7154.8595,
+     "change_pct": -0.766,
+     "volume": 5383582.0
+    },
+    "NQ": {
+     "last": 26007.6703,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -1.02,
+     "volume": 4967394.0
+    },
+    "YM": {
+     "last": 49725.1637,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.671,
+     "volume": 5212722.0
+    },
+    "RTY": {
+     "last": 267.9812,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.31,
+     "low": 263.97,
+     "change_pct": 0.843,
+     "volume": 34296191.0
+    },
+    "EUR-USD": {
+     "last": 1.0923,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0922,
+     "change_pct": -0.37,
+     "volume": 4519259.0
+    },
+    "GBP-USD": {
+     "last": 1.3072,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3054,
+     "change_pct": -0.315,
+     "volume": 5123232.0
+    },
+    "GC": {
+     "last": 3570.9249,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.562,
+     "volume": 5243257.0
+    },
+    "SI": {
+     "last": 40.9663,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.692,
+     "volume": 5125757.0
+    },
+    "CL": {
+     "last": 80.6842,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.665,
+     "volume": 5215092.0
+    },
+    "NG": {
+     "last": 3.695,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.874,
+     "volume": 5326723.0
+    },
+    "BTC": {
+     "last": 59295.0055,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.194,
+     "volume": 3825789.0
+    },
+    "ETH": {
+     "last": 1664.0676,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.51,
+     "volume": 4056370.0
+    },
+    "SOL": {
+     "last": 69.0646,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.82,
+     "volume": 5085918.0
+    }
+   }
+  },
+  {
+   "clock": "T+26",
+   "quotes": {
+    "AAPL": {
+     "last": 353.471,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.258,
+     "volume": 45207576.0
+    },
+    "NVDA": {
+     "last": 154.5402,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.368,
+     "volume": 390001144.0
+    },
+    "TSLA": {
+     "last": 384.3082,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.299,
+     "volume": 32882329.0
+    },
+    "AMZN": {
+     "last": 252.9392,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -0.96,
+     "volume": 37927070.0
+    },
+    "GOOGL": {
+     "last": 279.2624,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -1.006,
+     "volume": 38100254.0
+    },
+    "META": {
+     "last": 590.4053,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.204,
+     "volume": 16263332.0
+    },
+    "MSFT": {
+     "last": 494.488,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.404,
+     "volume": 27012821.0
+    },
+    "COIN": {
+     "last": 102.4848,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.787,
+     "volume": 11104184.0
+    },
+    "ES": {
+     "last": 7162.9252,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7154.8595,
+     "change_pct": -0.756,
+     "volume": 5618931.0
+    },
+    "NQ": {
+     "last": 26026.7216,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -0.948,
+     "volume": 5150800.0
+    },
+    "YM": {
+     "last": 49714.7002,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.692,
+     "volume": 5280719.0
+    },
+    "RTY": {
+     "last": 268.3105,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.3105,
+     "low": 263.97,
+     "change_pct": 0.967,
+     "volume": 34542797.0
+    },
+    "EUR-USD": {
+     "last": 1.0913,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0913,
+     "change_pct": -0.47,
+     "volume": 4675421.0
+    },
+    "GBP-USD": {
+     "last": 1.3077,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3054,
+     "change_pct": -0.275,
+     "volume": 5182301.0
+    },
+    "GC": {
+     "last": 3568.8513,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.62,
+     "volume": 5343438.0
+    },
+    "SI": {
+     "last": 40.9491,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.734,
+     "volume": 5336401.0
+    },
+    "CL": {
+     "last": 80.7335,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.604,
+     "volume": 5416228.0
+    },
+    "NG": {
+     "last": 3.6964,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.911,
+     "volume": 5425903.0
+    },
+    "BTC": {
+     "last": 59283.1275,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.213,
+     "volume": 3913061.0
+    },
+    "ETH": {
+     "last": 1665.8693,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.404,
+     "volume": 4285776.0
+    },
+    "SOL": {
+     "last": 69.0803,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.798,
+     "volume": 5228244.0
+    }
+   }
+  },
+  {
+   "clock": "T+27",
+   "quotes": {
+    "AAPL": {
+     "last": 353.4685,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.257,
+     "volume": 45407694.0
+    },
+    "NVDA": {
+     "last": 154.4465,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.424,
+     "volume": 390151124.0
+    },
+    "TSLA": {
+     "last": 384.5136,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.246,
+     "volume": 32968308.0
+    },
+    "AMZN": {
+     "last": 252.8199,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.006,
+     "volume": 38048995.0
+    },
+    "GOOGL": {
+     "last": 279.2139,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -1.023,
+     "volume": 38281907.0
+    },
+    "META": {
+     "last": 590.4566,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.195,
+     "volume": 16414458.0
+    },
+    "MSFT": {
+     "last": 494.2831,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.362,
+     "volume": 27231900.0
+    },
+    "COIN": {
+     "last": 102.4674,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.803,
+     "volume": 11344490.0
+    },
+    "ES": {
+     "last": 7160.1402,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7154.8595,
+     "change_pct": -0.795,
+     "volume": 5703716.0
+    },
+    "NQ": {
+     "last": 26027.7328,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -0.944,
+     "volume": 5322416.0
+    },
+    "YM": {
+     "last": 49704.3963,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.712,
+     "volume": 5377787.0
+    },
+    "RTY": {
+     "last": 268.1607,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.3105,
+     "low": 263.97,
+     "change_pct": 0.911,
+     "volume": 34750110.0
+    },
+    "EUR-USD": {
+     "last": 1.0915,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0913,
+     "change_pct": -0.448,
+     "volume": 4883647.0
+    },
+    "GBP-USD": {
+     "last": 1.3077,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3054,
+     "change_pct": -0.272,
+     "volume": 5276548.0
+    },
+    "GC": {
+     "last": 3570.2957,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.579,
+     "volume": 5509456.0
+    },
+    "SI": {
+     "last": 40.9453,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.744,
+     "volume": 5505767.0
+    },
+    "CL": {
+     "last": 80.7336,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.604,
+     "volume": 5609172.0
+    },
+    "NG": {
+     "last": 3.694,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.847,
+     "volume": 5511911.0
+    },
+    "BTC": {
+     "last": 59264.5703,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.244,
+     "volume": 3993423.0
+    },
+    "ETH": {
+     "last": 1666.5458,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.364,
+     "volume": 4422703.0
+    },
+    "SOL": {
+     "last": 69.0834,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.794,
+     "volume": 5366579.0
+    }
+   }
+  },
+  {
+   "clock": "T+28",
+   "quotes": {
+    "AAPL": {
+     "last": 353.4505,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.252,
+     "volume": 45472202.0
+    },
+    "NVDA": {
+     "last": 154.5435,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.366,
+     "volume": 390382585.0
+    },
+    "TSLA": {
+     "last": 384.3606,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.285,
+     "volume": 33176629.0
+    },
+    "AMZN": {
+     "last": 252.7735,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.025,
+     "volume": 38146590.0
+    },
+    "GOOGL": {
+     "last": 279.2651,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -1.005,
+     "volume": 38340371.0
+    },
+    "META": {
+     "last": 590.5982,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.172,
+     "volume": 16527329.0
+    },
+    "MSFT": {
+     "last": 494.1296,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.331,
+     "volume": 27334845.0
+    },
+    "COIN": {
+     "last": 102.4372,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.831,
+     "volume": 11512229.0
+    },
+    "ES": {
+     "last": 7164.0887,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7154.8595,
+     "change_pct": -0.74,
+     "volume": 5788036.0
+    },
+    "NQ": {
+     "last": 26036.6194,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -0.91,
+     "volume": 5423383.0
+    },
+    "YM": {
+     "last": 49718.7465,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.684,
+     "volume": 5593973.0
+    },
+    "RTY": {
+     "last": 268.2815,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.3105,
+     "low": 263.97,
+     "change_pct": 0.956,
+     "volume": 34957451.0
+    },
+    "EUR-USD": {
+     "last": 1.0919,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0913,
+     "change_pct": -0.414,
+     "volume": 5006532.0
+    },
+    "GBP-USD": {
+     "last": 1.3079,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3054,
+     "change_pct": -0.258,
+     "volume": 5369817.0
+    },
+    "GC": {
+     "last": 3570.6564,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.569,
+     "volume": 5657363.0
+    },
+    "SI": {
+     "last": 40.9445,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.745,
+     "volume": 5708020.0
+    },
+    "CL": {
+     "last": 80.7493,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.585,
+     "volume": 5750236.0
+    },
+    "NG": {
+     "last": 3.694,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.845,
+     "volume": 5710899.0
+    },
+    "BTC": {
+     "last": 59279.4869,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.219,
+     "volume": 4221440.0
+    },
+    "ETH": {
+     "last": 1666.651,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.358,
+     "volume": 4501013.0
+    },
+    "SOL": {
+     "last": 69.0676,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.816,
+     "volume": 5501467.0
+    }
+   }
+  },
+  {
+   "clock": "T+29",
+   "quotes": {
+    "AAPL": {
+     "last": 353.5155,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.271,
+     "volume": 45537499.0
+    },
+    "NVDA": {
+     "last": 154.7205,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.258,
+     "volume": 390585241.0
+    },
+    "TSLA": {
+     "last": 384.4564,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.26,
+     "volume": 33373442.0
+    },
+    "AMZN": {
+     "last": 252.782,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.021,
+     "volume": 38306967.0
+    },
+    "GOOGL": {
+     "last": 279.3391,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -0.979,
+     "volume": 38438707.0
+    },
+    "META": {
+     "last": 590.1329,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.25,
+     "volume": 16650129.0
+    },
+    "MSFT": {
+     "last": 494.226,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.35,
+     "volume": 27452254.0
+    },
+    "COIN": {
+     "last": 102.486,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.786,
+     "volume": 11570164.0
+    },
+    "ES": {
+     "last": 7163.6837,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7154.8595,
+     "change_pct": -0.746,
+     "volume": 5918646.0
+    },
+    "NQ": {
+     "last": 26034.7617,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -0.917,
+     "volume": 5542024.0
+    },
+    "YM": {
+     "last": 49713.8485,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.693,
+     "volume": 5782909.0
+    },
+    "RTY": {
+     "last": 268.3638,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.3638,
+     "low": 263.97,
+     "change_pct": 0.987,
+     "volume": 35184725.0
+    },
+    "EUR-USD": {
+     "last": 1.0915,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0913,
+     "change_pct": -0.449,
+     "volume": 5149051.0
+    },
+    "GBP-USD": {
+     "last": 1.3072,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3054,
+     "change_pct": -0.311,
+     "volume": 5496043.0
+    },
+    "GC": {
+     "last": 3572.1567,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.528,
+     "volume": 5863632.0
+    },
+    "SI": {
+     "last": 40.9473,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.739,
+     "volume": 5794742.0
+    },
+    "CL": {
+     "last": 80.7747,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.554,
+     "volume": 5910146.0
+    },
+    "NG": {
+     "last": 3.6944,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.858,
+     "volume": 5803789.0
+    },
+    "BTC": {
+     "last": 59291.4778,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.199,
+     "volume": 4364982.0
+    },
+    "ETH": {
+     "last": 1666.4234,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.372,
+     "volume": 4749676.0
+    },
+    "SOL": {
+     "last": 69.092,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.782,
+     "volume": 5687306.0
+    }
+   }
+  },
+  {
+   "clock": "T+30",
+   "quotes": {
+    "AAPL": {
+     "last": 353.57,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.286,
+     "volume": 45664091.0
+    },
+    "NVDA": {
+     "last": 154.6926,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.275,
+     "volume": 390649798.0
+    },
+    "TSLA": {
+     "last": 384.4104,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.272,
+     "volume": 33478346.0
+    },
+    "AMZN": {
+     "last": 252.7038,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.052,
+     "volume": 38360681.0
+    },
+    "GOOGL": {
+     "last": 279.3707,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -0.967,
+     "volume": 38567299.0
+    },
+    "META": {
+     "last": 590.2795,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.225,
+     "volume": 16884841.0
+    },
+    "MSFT": {
+     "last": 494.1962,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.344,
+     "volume": 27574474.0
+    },
+    "COIN": {
+     "last": 102.4584,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.811,
+     "volume": 11650868.0
+    },
+    "ES": {
+     "last": 7165.8667,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7154.8595,
+     "change_pct": -0.715,
+     "volume": 6121783.0
+    },
+    "NQ": {
+     "last": 26031.4354,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -0.93,
+     "volume": 5736714.0
+    },
+    "YM": {
+     "last": 49716.8043,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.688,
+     "volume": 5897326.0
+    },
+    "RTY": {
+     "last": 268.3533,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.3638,
+     "low": 263.97,
+     "change_pct": 0.983,
+     "volume": 35311607.0
+    },
+    "EUR-USD": {
+     "last": 1.0922,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0913,
+     "change_pct": -0.387,
+     "volume": 5264101.0
+    },
+    "GBP-USD": {
+     "last": 1.3077,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3054,
+     "change_pct": -0.275,
+     "volume": 5700186.0
+    },
+    "GC": {
+     "last": 3571.7394,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.539,
+     "volume": 5992427.0
+    },
+    "SI": {
+     "last": 40.9468,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.74,
+     "volume": 5892402.0
+    },
+    "CL": {
+     "last": 80.7904,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.535,
+     "volume": 6079224.0
+    },
+    "NG": {
+     "last": 3.6946,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.863,
+     "volume": 5860144.0
+    },
+    "BTC": {
+     "last": 59283.172,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.213,
+     "volume": 4523780.0
+    },
+    "ETH": {
+     "last": 1666.9881,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.339,
+     "volume": 4826878.0
+    },
+    "SOL": {
+     "last": 69.087,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.789,
+     "volume": 5882402.0
+    }
+   }
+  },
+  {
+   "clock": "T+31",
+   "quotes": {
+    "AAPL": {
+     "last": 353.4773,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.26,
+     "volume": 45847326.0
+    },
+    "NVDA": {
+     "last": 154.7148,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.262,
+     "volume": 390755866.0
+    },
+    "TSLA": {
+     "last": 384.4832,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.253,
+     "volume": 33670899.0
+    },
+    "AMZN": {
+     "last": 252.6315,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.08,
+     "volume": 38583875.0
+    },
+    "GOOGL": {
+     "last": 279.4248,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -0.948,
+     "volume": 38662508.0
+    },
+    "META": {
+     "last": 590.2298,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.233,
+     "volume": 16977992.0
+    },
+    "MSFT": {
+     "last": 494.3504,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.376,
+     "volume": 27632612.0
+    },
+    "COIN": {
+     "last": 102.5083,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.765,
+     "volume": 11814055.0
+    },
+    "ES": {
+     "last": 7166.4098,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7154.8595,
+     "change_pct": -0.708,
+     "volume": 6333537.0
+    },
+    "NQ": {
+     "last": 26038.9895,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -0.901,
+     "volume": 5920813.0
+    },
+    "YM": {
+     "last": 49714.5623,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.692,
+     "volume": 6131140.0
+    },
+    "RTY": {
+     "last": 268.3835,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.3835,
+     "low": 263.97,
+     "change_pct": 0.995,
+     "volume": 35494926.0
+    },
+    "EUR-USD": {
+     "last": 1.0927,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0913,
+     "change_pct": -0.335,
+     "volume": 5505129.0
+    },
+    "GBP-USD": {
+     "last": 1.3079,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3054,
+     "change_pct": -0.258,
+     "volume": 5876690.0
+    },
+    "GC": {
+     "last": 3571.0661,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.558,
+     "volume": 6060405.0
+    },
+    "SI": {
+     "last": 40.9339,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.771,
+     "volume": 5954423.0
+    },
+    "CL": {
+     "last": 80.8027,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.52,
+     "volume": 6205896.0
+    },
+    "NG": {
+     "last": 3.6939,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.843,
+     "volume": 5966107.0
+    },
+    "BTC": {
+     "last": 59304.6046,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.178,
+     "volume": 4605499.0
+    },
+    "ETH": {
+     "last": 1666.4479,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.37,
+     "volume": 4910221.0
+    },
+    "SOL": {
+     "last": 69.1027,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.767,
+     "volume": 6065443.0
+    }
+   }
+  },
+  {
+   "clock": "T+32",
+   "quotes": {
+    "AAPL": {
+     "last": 353.4808,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.261,
+     "volume": 45965693.0
+    },
+    "NVDA": {
+     "last": 154.7388,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.247,
+     "volume": 390890327.0
+    },
+    "TSLA": {
+     "last": 384.5871,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.226,
+     "volume": 33861174.0
+    },
+    "AMZN": {
+     "last": 252.7263,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.043,
+     "volume": 38744513.0
+    },
+    "GOOGL": {
+     "last": 279.4183,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -0.951,
+     "volume": 38790782.0
+    },
+    "META": {
+     "last": 590.1874,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.24,
+     "volume": 17100851.0
+    },
+    "MSFT": {
+     "last": 494.5135,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.409,
+     "volume": 27693536.0
+    },
+    "COIN": {
+     "last": 102.5224,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.753,
+     "volume": 11963167.0
+    },
+    "ES": {
+     "last": 7163.9892,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7154.8595,
+     "change_pct": -0.741,
+     "volume": 6448643.0
+    },
+    "NQ": {
+     "last": 26033.7379,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -0.921,
+     "volume": 6021488.0
+    },
+    "YM": {
+     "last": 49730.4994,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.66,
+     "volume": 6359493.0
+    },
+    "RTY": {
+     "last": 268.3962,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.3962,
+     "low": 263.97,
+     "change_pct": 1.0,
+     "volume": 35658069.0
+    },
+    "EUR-USD": {
+     "last": 1.0927,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0913,
+     "change_pct": -0.338,
+     "volume": 5592330.0
+    },
+    "GBP-USD": {
+     "last": 1.3086,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3054,
+     "change_pct": -0.206,
+     "volume": 6020539.0
+    },
+    "GC": {
+     "last": 3568.7351,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.623,
+     "volume": 6182930.0
+    },
+    "SI": {
+     "last": 40.9102,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.829,
+     "volume": 6119657.0
+    },
+    "CL": {
+     "last": 80.848,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.465,
+     "volume": 6381364.0
+    },
+    "NG": {
+     "last": 3.6931,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.822,
+     "volume": 6140270.0
+    },
+    "BTC": {
+     "last": 59286.3942,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.208,
+     "volume": 4710733.0
+    },
+    "ETH": {
+     "last": 1666.7678,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.351,
+     "volume": 5126142.0
+    },
+    "SOL": {
+     "last": 69.1199,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.743,
+     "volume": 6297366.0
+    }
+   }
+  },
+  {
+   "clock": "T+33",
+   "quotes": {
+    "AAPL": {
+     "last": 353.3975,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.237,
+     "volume": 46023320.0
+    },
+    "NVDA": {
+     "last": 154.7813,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.222,
+     "volume": 391002049.0
+    },
+    "TSLA": {
+     "last": 384.7078,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.195,
+     "volume": 33983254.0
+    },
+    "AMZN": {
+     "last": 252.7761,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.023,
+     "volume": 38833004.0
+    },
+    "GOOGL": {
+     "last": 279.4103,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -0.953,
+     "volume": 38886481.0
+    },
+    "META": {
+     "last": 590.1233,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.251,
+     "volume": 17151037.0
+    },
+    "MSFT": {
+     "last": 494.3986,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.386,
+     "volume": 27852298.0
+    },
+    "COIN": {
+     "last": 102.5016,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.772,
+     "volume": 12111889.0
+    },
+    "ES": {
+     "last": 7165.1362,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7154.8595,
+     "change_pct": -0.726,
+     "volume": 6628677.0
+    },
+    "NQ": {
+     "last": 26021.6014,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -0.967,
+     "volume": 6183640.0
+    },
+    "YM": {
+     "last": 49723.2263,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.675,
+     "volume": 6575712.0
+    },
+    "RTY": {
+     "last": 268.4788,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.4788,
+     "low": 263.97,
+     "change_pct": 1.031,
+     "volume": 35777403.0
+    },
+    "EUR-USD": {
+     "last": 1.0926,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0913,
+     "change_pct": -0.345,
+     "volume": 5819597.0
+    },
+    "GBP-USD": {
+     "last": 1.3083,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3054,
+     "change_pct": -0.227,
+     "volume": 6209616.0
+    },
+    "GC": {
+     "last": 3570.5649,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.572,
+     "volume": 6370241.0
+    },
+    "SI": {
+     "last": 40.9363,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.765,
+     "volume": 6201551.0
+    },
+    "CL": {
+     "last": 80.8362,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.479,
+     "volume": 6555686.0
+    },
+    "NG": {
+     "last": 3.6914,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.777,
+     "volume": 6264174.0
+    },
+    "BTC": {
+     "last": 59287.9614,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.205,
+     "volume": 4817875.0
+    },
+    "ETH": {
+     "last": 1666.7631,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.352,
+     "volume": 5223548.0
+    },
+    "SOL": {
+     "last": 69.0902,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.784,
+     "volume": 6397226.0
+    }
+   }
+  },
+  {
+   "clock": "T+34",
+   "quotes": {
+    "AAPL": {
+     "last": 353.3623,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.227,
+     "volume": 46176069.0
+    },
+    "NVDA": {
+     "last": 154.8116,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.203,
+     "volume": 391077249.0
+    },
+    "TSLA": {
+     "last": 384.7546,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.183,
+     "volume": 34053699.0
+    },
+    "AMZN": {
+     "last": 252.789,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -1.018,
+     "volume": 39023959.0
+    },
+    "GOOGL": {
+     "last": 279.4916,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -0.925,
+     "volume": 39090903.0
+    },
+    "META": {
+     "last": 590.2706,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.226,
+     "volume": 17297177.0
+    },
+    "MSFT": {
+     "last": 494.5805,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.422,
+     "volume": 28076264.0
+    },
+    "COIN": {
+     "last": 102.5628,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.715,
+     "volume": 12172577.0
+    },
+    "ES": {
+     "last": 7165.0632,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7154.8595,
+     "change_pct": -0.727,
+     "volume": 6837968.0
+    },
+    "NQ": {
+     "last": 26032.4099,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -0.926,
+     "volume": 6312096.0
+    },
+    "YM": {
+     "last": 49720.4042,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.68,
+     "volume": 6768858.0
+    },
+    "RTY": {
+     "last": 268.4092,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.4788,
+     "low": 263.97,
+     "change_pct": 1.004,
+     "volume": 35892776.0
+    },
+    "EUR-USD": {
+     "last": 1.0923,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0913,
+     "change_pct": -0.374,
+     "volume": 6038139.0
+    },
+    "GBP-USD": {
+     "last": 1.309,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3054,
+     "change_pct": -0.176,
+     "volume": 6425324.0
+    },
+    "GC": {
+     "last": 3569.3735,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.605,
+     "volume": 6561626.0
+    },
+    "SI": {
+     "last": 40.9301,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.78,
+     "volume": 6376150.0
+    },
+    "CL": {
+     "last": 80.8609,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.449,
+     "volume": 6630730.0
+    },
+    "NG": {
+     "last": 3.6894,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.721,
+     "volume": 6389564.0
+    },
+    "BTC": {
+     "last": 59280.6692,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.217,
+     "volume": 4904804.0
+    },
+    "ETH": {
+     "last": 1666.3946,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.373,
+     "volume": 5276291.0
+    },
+    "SOL": {
+     "last": 69.041,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.853,
+     "volume": 6641313.0
+    }
+   }
+  },
+  {
+   "clock": "T+35",
+   "quotes": {
+    "AAPL": {
+     "last": 352.985,
+     "prev_close": 349.08,
+     "open": 348.06,
+     "high": 354.4,
+     "low": 345.88,
+     "change_pct": 1.119,
+     "volume": 46252819.0
+    },
+    "NVDA": {
+     "last": 154.7574,
+     "prev_close": 165.05,
+     "open": 159.1,
+     "high": 159.92,
+     "low": 150.5,
+     "change_pct": -6.236,
+     "volume": 391253542.0
+    },
+    "TSLA": {
+     "last": 384.4303,
+     "prev_close": 385.46,
+     "open": 383.77,
+     "high": 390.09,
+     "low": 375.5,
+     "change_pct": -0.267,
+     "volume": 34183043.0
+    },
+    "AMZN": {
+     "last": 253.3936,
+     "prev_close": 255.39,
+     "open": 252.29,
+     "high": 255.56,
+     "low": 250.53,
+     "change_pct": -0.782,
+     "volume": 39083699.0
+    },
+    "GOOGL": {
+     "last": 279.1941,
+     "prev_close": 282.1,
+     "open": 281.6,
+     "high": 281.78,
+     "low": 276.03,
+     "change_pct": -1.03,
+     "volume": 39283556.0
+    },
+    "META": {
+     "last": 590.3823,
+     "prev_close": 597.6,
+     "open": 589.5,
+     "high": 600.32,
+     "low": 584.26,
+     "change_pct": -1.208,
+     "volume": 17404385.0
+    },
+    "MSFT": {
+     "last": 494.667,
+     "prev_close": 492.5,
+     "open": 490.13,
+     "high": 501.82,
+     "low": 488.43,
+     "change_pct": 0.44,
+     "volume": 28272511.0
+    },
+    "COIN": {
+     "last": 102.6081,
+     "prev_close": 108.78,
+     "open": 107.2,
+     "high": 107.5,
+     "low": 101.91,
+     "change_pct": -5.674,
+     "volume": 12288589.0
+    },
+    "ES": {
+     "last": 7164.9362,
+     "prev_close": 7217.5,
+     "open": 7212.5,
+     "high": 7224.0,
+     "low": 7154.8595,
+     "change_pct": -0.728,
+     "volume": 6893271.0
+    },
+    "NQ": {
+     "last": 26007.2473,
+     "prev_close": 26275.75,
+     "open": 26279.5,
+     "high": 26350.75,
+     "low": 25904.5,
+     "change_pct": -1.022,
+     "volume": 6436782.0
+    },
+    "YM": {
+     "last": 49707.1614,
+     "prev_close": 50061.0,
+     "open": 50027.0,
+     "high": 50060.0,
+     "low": 49690.7375,
+     "change_pct": -0.707,
+     "volume": 6880698.0
+    },
+    "RTY": {
+     "last": 268.5485,
+     "prev_close": 265.74,
+     "open": 264.02,
+     "high": 268.5485,
+     "low": 263.97,
+     "change_pct": 1.057,
+     "volume": 35999522.0
+    },
+    "EUR-USD": {
+     "last": 1.0906,
+     "prev_close": 1.0964,
+     "open": 1.0963,
+     "high": 1.0966,
+     "low": 1.0906,
+     "change_pct": -0.533,
+     "volume": 6166476.0
+    },
+    "GBP-USD": {
+     "last": 1.3075,
+     "prev_close": 1.3113,
+     "open": 1.3113,
+     "high": 1.3119,
+     "low": 1.3054,
+     "change_pct": -0.286,
+     "volume": 6671519.0
+    },
+    "GC": {
+     "last": 3565.7825,
+     "prev_close": 3591.1,
+     "open": 3586.9,
+     "high": 3602.9,
+     "low": 3561.1,
+     "change_pct": -0.705,
+     "volume": 6689495.0
+    },
+    "SI": {
+     "last": 40.9146,
+     "prev_close": 41.252,
+     "open": 41.16,
+     "high": 41.77,
+     "low": 40.905,
+     "change_pct": -0.818,
+     "volume": 6586183.0
+    },
+    "CL": {
+     "last": 80.7777,
+     "prev_close": 82.05,
+     "open": 81.68,
+     "high": 81.86,
+     "low": 80.5421,
+     "change_pct": -1.551,
+     "volume": 6710109.0
+    },
+    "NG": {
+     "last": 3.6901,
+     "prev_close": 3.663,
+     "open": 3.667,
+     "high": 3.731,
+     "low": 3.655,
+     "change_pct": 0.74,
+     "volume": 6626274.0
+    },
+    "BTC": {
+     "last": 59302.6569,
+     "prev_close": 60624.8721,
+     "open": 59230.5,
+     "high": 60773.3,
+     "low": 58950.1,
+     "change_pct": -2.181,
+     "volume": 5005079.0
+    },
+    "ETH": {
+     "last": 1665.6604,
+     "prev_close": 1706.9043,
+     "open": 1661.33,
+     "high": 1710.04,
+     "low": 1649.26,
+     "change_pct": -2.416,
+     "volume": 5391022.0
+    },
+    "SOL": {
+     "last": 69.0432,
+     "prev_close": 71.8075,
+     "open": 68.77,
+     "high": 72.02,
+     "low": 68.51,
+     "change_pct": -3.85,
+     "volume": 6695162.0
+    }
+   }
+  }
+ ]
+}

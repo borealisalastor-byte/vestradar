@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="vestradar social preview">
+  <rect width="1280" height="640" fill="#0b0e14"/>
+  <rect width="1280" height="8" fill="#3fb950"/>
+
+  <text x="80" y="214" fill="#e6edf3" font-family="menlo, consolas, monospace" font-size="92" font-weight="bold">vestradar</text>
+  <text x="80" y="292" fill="#3fb950" font-family="menlo, consolas, monospace" font-size="34">64 perpetual markets, one ranked board.</text>
+  <text x="80" y="346" fill="#c9d1d9" font-family="menlo, consolas, monospace" font-size="26">Free public quotes · explainable signals · works offline</text>
+
+  <g font-family="menlo, consolas, monospace" font-size="24" fill="#8b949e">
+    <text x="80" y="448">41 US stocks</text>
+    <text x="330" y="448">4 indices</text>
+    <text x="520" y="448">7 FX</text>
+    <text x="650" y="448">5 crypto</text>
+    <text x="830" y="448">0 dependencies</text>
+  </g>
+
+  <text x="80" y="536" fill="#58a6ff" font-family="menlo, consolas, monospace" font-size="26">$ python -m vestradar serve --open</text>
+  <text x="80" y="580" fill="#f85149" font-family="menlo, consolas, monospace" font-size="18">data only · not investment advice · no order placement</text>
+</svg>

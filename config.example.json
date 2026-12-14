@@ -1,0 +1,62 @@
+{
+  "_说明": "watchlist 填 64 个品种中的任意 id；refresh_seconds 是看板/轮询间隔；signals 里是信号阈值，可自行调松紧",
+  "watchlist": [
+    "AAPL",
+    "NVDA",
+    "TSLA",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "MSFT",
+    "COIN",
+    "ES",
+    "NQ",
+    "YM",
+    "RTY",
+    "EUR-USD",
+    "GBP-USD",
+    "GC",
+    "SI",
+    "CL",
+    "NG",
+    "BTC",
+    "ETH",
+    "SOL"
+  ],
+  "refresh_seconds": 5,
+  "history": 240,
+  "loop_interval_seconds": 3,
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8765
+  },
+  "signals": {
+    "rapid_move_pct": 0.6,
+    "rapid_window": 3,
+    "volume_burst_ratio": 3.0,
+    "volume_min_samples": 3,
+    "amplitude_pct": {
+      "stock": 3.0,
+      "index": 1.2,
+      "fx": 0.6,
+      "metal": 1.5,
+      "energy": 3.0,
+      "crypto": 4.0
+    },
+    "extreme_position": 0.9,
+    "stale_polls": 3,
+    "leverage_watch": 0.35,
+    "leverage_alert": 0.6,
+    "gap_pct": 1.0
+  },
+  "replay": {
+    "file": "data/replay/markets.json",
+    "loop": true
+  },
+  "finnhub": {
+    "keys": [],
+    "per_minute": 60,
+    "crosscheck_threshold_pct": 0.35,
+    "_说明": "key 建议只放环境变量 FINNHUB_API_KEYS，不要写进这个文件"
+  }
+}
